@@ -1,5 +1,3 @@
-# Zepto_Sql_project-
-
 # Zepto SQL Data Analysis Project
 
 ##  Project Overview
